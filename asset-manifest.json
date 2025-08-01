@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e6c13ad2.css",
+    "main.js": "/static/js/main.9ffa1a89.js",
+    "static/js/453.400e2986.chunk.js": "/static/js/453.400e2986.chunk.js",
+    "static/media/back.mp4": "/static/media/back.abec8b8af0cb4ce4d857.mp4",
+    "static/media/WhatsApp Image 2025-06-02 at 18.46.57_0865a85b.jpg": "/static/media/WhatsApp Image 2025-06-02 at 18.46.57_0865a85b.36605acf6af693206e53.jpg",
+    "static/media/WhatsApp Image 2025-06-02 at 18.32.04_d3a28375.jpg": "/static/media/WhatsApp Image 2025-06-02 at 18.32.04_d3a28375.c12ca3bbcfe310f3b7e1.jpg",
+    "static/media/codeworks.png": "/static/media/codeworks.a6c2e0e6bab71341a098.a6c2e0e6bab71341a098.png",
+    "static/media/big-iTj534Glcr (1).png": "/static/media/big-iTj534Glcr (1).8796370622ec8648c004.png",
+    "static/media/ChatGPT Image May 21, 2025, 07_30_23 PM.png": "/static/media/ChatGPT Image May 21, 2025, 07_30_23 PM.5857090cb9378ce5f1a4.png",
+    "index.html": "/index.html",
+    "main.e6c13ad2.css.map": "/static/css/main.e6c13ad2.css.map",
+    "main.9ffa1a89.js.map": "/static/js/main.9ffa1a89.js.map",
+    "453.400e2986.chunk.js.map": "/static/js/453.400e2986.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9ffa1a89.js"
+  ]
+}
